@@ -1,0 +1,66 @@
+{
+  "question_code": "19(a)",
+  "topic": "Issue of Shares",
+  "question_text": "Sun Ltd. forfeited 200 equity shares of ₹ 10 each, fully called up, held by Mohan for non-payment of final call of ₹ 3 per share. Pass the necessary journal entry.",
+  "table_title": "Books of Sun Ltd.",
+  "table_subtitle": "Journal",
+  "table_headers": ["Date", "Particulars", "L.F.", "Dr. Amount (₹)", "Cr. Amount (₹)"],
+  "options": [
+    { "key": "opt_share_cap", "option_text": "Share Capital A/c Dr.", "option_type": "particular", "is_distractor": false, "quantity": 1 },
+    { "key": "opt_forfeited", "option_text": "To Share Forfeiture A/c", "option_type": "particular", "is_distractor": false, "quantity": 1 },
+    { "key": "opt_final_call", "option_text": "To Share Final Call A/c", "option_type": "particular", "is_distractor": false, "quantity": 1 },
+    { "key": "amt_2000", "option_text": "2,000", "option_type": "amount", "is_distractor": false, "quantity": 1 },
+    { "key": "amt_1400", "option_text": "1,400", "option_type": "amount", "is_distractor": false, "quantity": 1 },
+    { "key": "amt_600", "option_text": "600", "option_type": "amount", "is_distractor": false, "quantity": 1 }
+  ],
+  "rows": [
+    {
+      "row_order": 1,
+      "entry_group": 1,
+      "row_type": "debit",
+      "cells": [
+        { "col_index": 0, "cell_mode": "empty" },
+        { "col_index": 1, "cell_mode": "dropzone", "correct_option_key": "opt_share_cap" },
+        { "col_index": 2, "cell_mode": "empty" },
+        { "col_index": 3, "cell_mode": "dropzone", "correct_option_key": "amt_2000" },
+        { "col_index": 4, "cell_mode": "empty" }
+      ]
+    },
+    {
+      "row_order": 2,
+      "entry_group": 1,
+      "row_type": "credit",
+      "cells": [
+        { "col_index": 0, "cell_mode": "empty" },
+        { "col_index": 1, "cell_mode": "dropzone", "correct_option_key": "opt_forfeited" },
+        { "col_index": 2, "cell_mode": "empty" },
+        { "col_index": 3, "cell_mode": "empty" },
+        { "col_index": 4, "cell_mode": "dropzone", "correct_option_key": "amt_1400" }
+      ]
+    },
+    {
+      "row_order": 3,
+      "entry_group": 1,
+      "row_type": "credit",
+      "cells": [
+        { "col_index": 0, "cell_mode": "empty" },
+        { "col_index": 1, "cell_mode": "dropzone", "correct_option_key": "opt_final_call" },
+        { "col_index": 2, "cell_mode": "empty" },
+        { "col_index": 3, "cell_mode": "empty" },
+        { "col_index": 4, "cell_mode": "dropzone", "correct_option_key": "amt_600" }
+      ]
+    },
+    {
+      "row_order": 4,
+      "entry_group": 1,
+      "row_type": "narration",
+      "cells": [
+        { "col_index": 0, "cell_mode": "empty" },
+        { "col_index": 1, "cell_mode": "static", "static_text": "(Forfeiture of 200 shares for non-payment of final call)" },
+        { "col_index": 2, "cell_mode": "empty" },
+        { "col_index": 3, "cell_mode": "empty" },
+        { "col_index": 4, "cell_mode": "empty" }
+      ]
+    }
+  ]
+}
